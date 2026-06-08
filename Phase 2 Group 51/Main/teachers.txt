@@ -1,0 +1,5 @@
+1|zeyad|Zeyad@school.com|SE I
+2|Malak|Malak@school.com|OOP
+3|Sameh|Sameh@school.com|Numerical
+1|Ziad|Ziad@school.com|OOP
+2|mohamed|mohamed@school.com |Ahmed

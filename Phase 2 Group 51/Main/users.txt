@@ -1,0 +1,6 @@
+student1,pass123,Student
+teacher1,teach123,Teacher
+admin1,admin123,Admin
+Malak,school.com,Teacher
+zeyad,school.com,Admin
+zyad,18,CS,zyad@,Student

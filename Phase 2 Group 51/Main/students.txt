@@ -1,0 +1,3 @@
+1,Malak,20,CS,malak@school.com,2401
+2,zeyad,19,CS,zeyad@school.com,ppppppp
+3,zyad,18,CS,zyad@school.com,wwwwwww
